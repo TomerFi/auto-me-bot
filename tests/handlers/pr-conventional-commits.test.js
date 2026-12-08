@@ -133,7 +133,7 @@ suite('Testing the pr-conventional-commits handler', () => {
                     text: [
                         `### ${fakeCommitUrl}`,
                         '```',
-                        'chore: unit test this thing' + EOL,
+                        'chore: unit test this thing',
                         'missing line break',
                         '```',
                         '#### Warnings',
@@ -254,7 +254,7 @@ suite('Testing the pr-conventional-commits handler', () => {
                         '| type-empty | 2 | type may not be empty |',
                         `### ${fakeCommitUrl}`,
                         '```',
-                        'chore: unit test this thing' + EOL,
+                        'chore: unit test this thing',
                         'missing line break',
                         '```',
                         '#### Warnings',
